@@ -1,0 +1,43 @@
+.drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  height: 100%;
+  width: min(400px, 100%);
+  background: var(--cream);
+  border-left: 4px solid var(--ink);
+  z-index: 50;
+  transform: translateX(100%);
+  transition: transform .25s;
+  display: flex;
+  flex-direction: column;
+}
+.drawer.open { transform: none; }
+
+.d-head { display: flex; justify-content: space-between; align-items: center; padding: 1rem; background: var(--gold); border-bottom: 3px solid var(--ink); }
+.d-head button { border: 3px solid var(--ink); background: #fff; width: 36px; height: 36px; font-weight: 800; cursor: pointer; }
+
+#cartList { list-style: none; padding: 1rem; overflow: auto; flex: 1; }
+#cartList li { display: flex; justify-content: space-between; gap: .6rem; border-bottom: 2px dashed #0003; padding: .6rem 0; font-weight: 700; font-size: .9rem; }
+#cartList button { border: 2px solid var(--ink); background: #fff; cursor: pointer; }
+.empty { opacity: .6; text-align: center; padding: 2rem 0; }
+
+.d-foot { padding: 1rem; border-top: 3px solid var(--ink); display: grid; gap: .5rem; }
+.d-foot label { font-size: .8rem; font-weight: 800; display: grid; gap: .2rem; }
+.d-foot input, .d-foot select { padding: .5rem; border: 3px solid var(--ink); font: 600 .9rem var(--body); }
+.total { font: 700 1.2rem var(--pix); }
+
+.toast {
+  position: fixed;
+  bottom: 1.2rem;
+  left: 50%;
+  transform: translate(-50%, 120px);
+  background: var(--ink);
+  color: #fff;
+  padding: .7rem 1.2rem;
+  border: 3px solid var(--gold);
+  font-weight: 800;
+  transition: transform .25s;
+  z-index: 60;
+}
+.toast.show { transform: translate(-50%, 0); }

@@ -1,0 +1,41 @@
+:root {
+  --ink: #1a0f2e;
+  --cream: #fff9e0;
+  --grass: #1f8a3b;
+  --grass-d: #0f5a26;
+  --lime: #b8e986;
+  --mint: #d8f5d0;
+  --pink: #d4087a;
+  --gold: #ffd42a;
+  --red: #c1281c;
+  --white: #fff;
+  --pix: 'Pixelify Sans', monospace;
+  --body: 'Nunito', system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--body);
+  color: var(--ink);
+  line-height: 1.5;
+  background:
+    linear-gradient(rgba(15, 90, 38, .07) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(90deg, rgba(15, 90, 38, .07) 1px, transparent 1px) 0 0 / 32px 32px,
+    var(--lime);
+}
+
+h1, h2, h3, h4, h5, .btn, .tag, .brand {
+  font-family: var(--pix);
+}
+
+.p { color: var(--pink); }
+.g { color: var(--grass); }
+a { color: inherit; }

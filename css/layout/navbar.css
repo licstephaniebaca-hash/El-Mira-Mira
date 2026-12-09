@@ -1,0 +1,30 @@
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: .8rem 6vw;
+  background: var(--cream);
+  border-bottom: 3px solid var(--ink);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.brand { text-decoration: none; font-size: 1.3rem; font-weight: 700; }
+.logo {
+  display: inline-grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  background: var(--gold);
+  border: 3px solid var(--ink);
+  margin-right: .4rem;
+}
+
+.nav nav { display: flex; gap: 1.6rem; }
+.nav nav a { text-decoration: none; font-weight: 800; }
+.nav nav a:hover { color: var(--pink); }
+
+.cart-btn { background: var(--gold); color: var(--ink); }
+.cart-btn b { background: var(--pink); color: #fff; padding: 0 .45rem; margin-left: .3rem; }

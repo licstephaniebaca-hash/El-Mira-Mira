@@ -1,0 +1,13 @@
+@import './base/variables.css';
+@import './base/componentes.css';
+
+@import './layout/navbar.css';
+@import './layout/portada.css';
+@import './layout/footer.css';
+
+@import './modules/menu.css';
+@import './modules/lab.css';
+@import './modules/envio.css';
+@import './modules/carrito.css';
+
+@import './responsive.css';
