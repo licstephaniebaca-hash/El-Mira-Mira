@@ -3,19 +3,19 @@ export const PRICE = 38;
 export const CUSTOM_EXTRA = 5;
 
 export const MENU = [
-  { id: 1, tag: 'Clásico', n: '01', name: 'Salsa Verde', desc: 'Pollo con salsa verde tradicional/artesanal.', det: '¡Ataques críticos de cubiertos!, Jugoso, verde y con el picor justo para subir de nivel.', bg: '#1f8a3b', hot: 4 },
-  { id: 2, tag: 'Legendario', n: '02', name: 'Mole Poblano', desc: 'Receta artesanal dulce-picante con pollo.', det: 'El jefe final del sabor: oscuro, misterioso y con asento chilango.', bg: '#c1281c', hot: 1 },
-  { id: 3, tag: 'Épico', n: '03', name: 'Rajas con Queso', desc: 'Chiles poblanos con queso que se derrite.', det: '¿Es un tamal enojado con corazón de queso?, ¡Que delicia!', bg: '#ffd42a', hot: 3, dark: true },
-  { id: 4, tag: 'Tierno', n: '04', name: 'Fresa para los finos', desc: 'El clásico esponjoso rosa tradicional.', det: 'Poción de felicidad: esponjoso, rosita, tierno y delicioso.', bg: '#d4087a', hot: 0 },
-  { id: 5, tag: 'Encantador', n: '05', name: 'Chocolate para waifus', desc: '100% chocolate tradicional.', det: 'dulce, calientito uffff... pura dulzura envuelta en hoja.', bg: '#2e280d', hot: 0 }
-
+  { id: 1, tag: 'Clásico', n: '01', name: 'Salsa Verde', desc: 'Pollo con salsa verde tradicional/artesanal.', det: '¡Ataques críticos de cubiertos!, Jugoso, verde y con el picor justo para subir de nivel.', image: 'img/verde.jpeg', bg: '#1f8a3b', hot: 4 },
+  { id: 2, tag: 'Legendario', n: '02', name: 'Mole Poblano', desc: 'Receta artesanal dulce-picante con pollo.', det: 'El jefe final del sabor: oscuro, misterioso y con asento chilango.', image: 'img/mole.jpeg', bg: '#c1281c', hot: 1 },
+  { id: 3, tag: 'Épico', n: '03', name: 'Rajas con Queso', desc: 'Chiles poblanos con queso que se derrite.', det: '¿Es un tamal enojado con corazón de queso?, ¡Que delicia!', image: 'img/rajas.jpeg', bg: '#ffd42a', hot: 3, dark: true },
+  { id: 4, tag: 'Tierno', n: '04', name: 'Fresa para los finos', desc: 'El clásico esponjoso rosa tradicional.', det: 'Poción de felicidad: esponjoso, rosita, tierno y delicioso.', image: 'img/fresa.jpeg', bg: '#d4087a', hot: 0 },
+  { id: 5, tag: 'Encantador', n: '05', name: 'Chocolate para waifus', desc: '100% chocolate tradicional.', det: 'dulce, calientito uffff... pura dulzura envuelta en hoja.', image: 'img/chocolate.jpeg', bg: '#2e280d', hot: 0 }
 ];
 export const ZONES = [
-  ['Centro', 30],
-  ['Supermanzanas', 40],
-  ['Regiones', 50],
-  ['Zona Hotelera', 70],
-  ['Puerto Juárez', 60]
+   ['Vista Real', 0],
+  ['la joya', 0],
+  ['Galaxias', 5],
+  ['Paseos del Mar', 5],
+  ['Villas Lakin', 10],
+  ['Cielo Nuevo', 10]
 ];
 
 export const STEPS = [

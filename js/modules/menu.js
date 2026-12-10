@@ -8,7 +8,7 @@ export function initMenu() {
   $('#cards').innerHTML = MENU.map(m => `
     <article class="card">
       <div class="top" style="background:${m.bg};${m.dark ? 'color:#1a0f2e' : ''}"><span>${m.tag}</span><span>N.º ${m.n}</span></div>
-      <div class="pic" style="background:${m.bg}33">${m.emoji}</div>
+      <div class="pic" style="background:${m.bg}33"><img src="${m.image}" alt="${m.name}"></div>
       <div class="info">
         <h3>${m.name} <small>${'🔥'.repeat(m.hot)}</small></h3>
         <p class="desc">${m.desc}</p><p class="det">${m.det}</p>

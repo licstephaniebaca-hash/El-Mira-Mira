@@ -3,15 +3,34 @@
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  padding: .8rem 6vw;
+  padding: 1.15rem 6vw;
+  min-height: 92px;
   background: var(--cream);
   border-bottom: 3px solid var(--ink);
   position: sticky;
   top: 0;
   z-index: 20;
+  overflow: visible;
+}
+.nav nav {
+  display: flex;
+  gap: 1.8rem;
+}
+.nav nav a:hover {
+  color: var(--pink);
 }
 
-.brand { text-decoration: none; font-size: 1.3rem; font-weight: 700; }
+.brand {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  font-size: 1.55rem;
+  font-weight: 700;
+  padding: .6rem 1.3rem .6rem .6rem;
+  animation: float-logo 2.6s infinite ease-in-out;
+}
+
 .logo {
   display: inline-grid;
   place-items: center;
@@ -28,3 +47,99 @@
 
 .cart-btn { background: var(--gold); color: var(--ink); }
 .cart-btn b { background: var(--pink); color: #fff; padding: 0 .45rem; margin-left: .3rem; }
+
+.brand {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  font-size: 1.3rem;
+  font-weight: 700;
+  padding: .45rem 1.1rem .45rem .5rem;
+}
+
+.brand-gooey {
+  position: absolute;
+  inset: 0;
+  filter: url(#gooey-outline);
+  pointer-events: none;
+}
+
+.gooey-box {
+  position: absolute;
+  inset: 0px 0 0 -4px;
+  background: #ffffff;
+  border-radius: 8px;
+}
+
+.gooey-avatar-bg {
+  position: absolute;
+  left: -4px;
+  top: -8px;
+  bottom: 0;
+  width: 68px;
+  height: 68px;
+  height: auto;
+  background: #ffffff;
+  border-radius: 10px;
+}
+
+.steam {
+  position: absolute;
+  left: 20px;
+  top: -2px;
+  width: 16px;
+  height: 16px;
+  background: #000;
+  border-radius: 5px;
+  animation: steam-rise 2.6s infinite ease-in-out;
+}
+
+.steam.s2 { left: 34px; width: 14px; height: 14px; animation-delay: .65s; }
+.steam.s3 { left: 12px; width: 13px; height: 13px; animation-delay: 1.3s; }
+.steam.s4 { left: 28px; width: 15px; height: 15px; animation-delay: 1.95s; }
+
+@keyframes steam-rise {
+  0% {
+    transform: translate(0, 4px) scale(1);
+  }
+  50% {
+    transform: translate(6px, -16px) scale(.85);
+  }
+  85% {
+    transform: translate(-3px, -28px) scale(.55);
+  }
+  100% {
+    transform: translate(2px, -36px) scale(0);
+  }
+}
+
+.brand-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: .85rem;
+}
+
+.brand-pic {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  object-position: center;
+  border: 3px solid var(--ink);
+  border-radius: 8px;
+  margin-top: -6px;
+  background: var(--cream);
+}
+.brand-txt {
+  padding-top: 4px;
+}
+@keyframes float-logo {
+  0%, 100% {
+    transform: translateY(-3px);
+  }
+  50% {
+    transform: translateY(12px);
+  }
+}

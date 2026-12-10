@@ -6,13 +6,51 @@
 <title>El Mira Mira</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&family=Pixelify+Sans:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 <header class="nav">
-  <a class="brand" href="#inicio"><span class="logo">🌽</span> El <span class="p">Mira</span> <span class="g">Mira</span></a>
-  <nav>
+<a class="brand" href="#inicio">
+  <div class="brand-gooey">
+    <div class="gooey-box"></div>
+    <div class="gooey-avatar-bg"></div>
+    <span class="steam s1"></span>
+    <span class="steam s2"></span>
+    <span class="steam s3"></span>
+    <span class="steam s4"></span>
+  </div>
+
+  <div class="brand-content">
+    <img class="brand-pic" src="img/logo.png" alt="El Mira Mira">
+    <span class="brand-txt">El <span class="p">Mira</span> <span class="g">Mira</span></span>
+  </div>
+</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <filter id="gooey-outline" x="-30%" y="-60%" width="160%" height="220%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="4" result="blur" />
+      <feColorMatrix in="blur" mode="matrix"
+        values="1 0 0 0 0
+                0 1 0 0 0
+                0 0 1 0 0
+                0 0 0 22 -9" result="goo" />
+
+      <feMorphology in="goo" operator="dilate" radius="2.5" result="outline" />
+      <feFlood flood-color="#1a0f2e" result="ink" />
+      <feComposite in="ink" in2="outline" operator="in" result="border" />
+
+      <feFlood flood-color="#fff9e0" result="fillColor" />
+      <feComposite in="fillColor" in2="goo" operator="in" result="fill" />
+
+      <feMerge>
+        <feMergeNode in="border" />
+        <feMergeNode in="fill" />
+      </feMerge>
+    </filter>
+  </defs>
+</svg>  <nav>
     <a href="#menu">Menú</a><a href="#laboratorio">Crea tu Tamal</a><a href="#envios">Pedidos y Envíos</a>
   </nav>
   <button class="btn cart-btn" id="openCart">🧺 Carrito <b id="cartCount">0</b></button>
@@ -21,8 +59,8 @@
 <main id="inicio">
 <section class="hero">
   <div class="hero-txt">
-    <span class="tag pink">Estilo Ciudad de México · Hecho en Cancún</span>
-    <h1>¡Los tamales más <em class="p">épicos</em> de Cancún, <em class="g">bloque a bloque</em> y sabor a sabor!</h1>
+    <span class="tag pink">DEL BARRIO A LA COSTA </span>
+    <h1>¡Tamales con flow <em class="p">chilango</em> en plena costa, <em class="g">ni el sol les quita</em> lo sabroso!</h1>
     <p>El auténtico sabor chilango, calientito y recién salido de la vaporera, directo a tu puerta en el Caribe mexicano.</p>
     <div class="cta">
       <a class="btn green" href="#menu">🧺 ¡Armar mi pedido ahora!</a>
@@ -33,9 +71,10 @@
 </section>
 
 <section class="sec menu" id="menu">
-  <span class="tag yellow">Inventario de sabores</span>
-  <h2>Los clásicos que nunca fallan</h2>
-  <p class="sub">Cuatro cartas legendarias de la vaporera chilanga. Elige las tuyas y arma tu equipo.</p>
+  <span class="tag yellow">¡Llévele, llévele!</span>
+  <h2>¡A que no se lleva nomás uno, si huelen hasta la esquina!</h2>
+  <p class="sub">Cuatro cartas legendarias de la vaporera chilanga. Llena tu inventario 
+    antes de salir a explorar, que en esta aventura no se sobrevive con manzanas.</p>
   <div class="cards" id="cards"></div>
 </section>
 
@@ -91,7 +130,6 @@
   <div><h5>El <span class="p">Mira</span> Mira</h5><p>Tamales auténticos estilo Ciudad de México, hechos con cariño en el Caribe.</p></div>
   <div><h5>Ubicación</h5><p>📍 Cancún, Quintana Roo, México</p><p>🕒 Entregas: lunes a domingo, 7:00 a 11:00 y 18:00 a 22:00</p></div>
   <div><h5>Contacto</h5><p>💬 WhatsApp 998 937 4276</p><p><a href="#">Aviso de privacidad</a></p></div>
-  <div><h5>Compra tranquila</h5><p class="box">🔒 Conexión cifrada SSL</p><p class="box">🛡 Sin guardar tus datos personales</p></div>
   <small>© 2026 El Mira Mira · Cancún, Q. Roo</small>
 </footer>
 

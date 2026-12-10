@@ -14,11 +14,32 @@
 }
 .drawer.open { transform: none; }
 
-.d-head { display: flex; justify-content: space-between; align-items: center; padding: 1rem; background: var(--gold); border-bottom: 3px solid var(--ink); }
-.d-head button { border: 3px solid var(--ink); background: #fff; width: 36px; height: 36px; font-weight: 800; cursor: pointer; }
+.d-head { 
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center; 
+  padding: 1rem; 
+  background: var(--gold); 
+  border-bottom: 3px solid var(--ink); }
+
+.d-head button { 
+  border: 3px solid var(--ink); 
+  background: #fff; 
+  width: 36px; 
+  height: 36px; 
+  font-weight: 800; 
+  cursor: pointer; }
 
 #cartList { list-style: none; padding: 1rem; overflow: auto; flex: 1; }
-#cartList li { display: flex; justify-content: space-between; gap: .6rem; border-bottom: 2px dashed #0003; padding: .6rem 0; font-weight: 700; font-size: .9rem; }
+
+#cartList li {
+   display: flex; 
+   justify-content: space-between; 
+   gap: .6rem; border-bottom: 2px dashed #0003; 
+   padding: .6rem 0; 
+   font-weight: 700; 
+   font-size: .9rem; }
+   
 #cartList button { border: 2px solid var(--ink); background: #fff; cursor: pointer; }
 .empty { opacity: .6; text-align: center; padding: 2rem 0; }
 

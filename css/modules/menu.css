@@ -1,5 +1,6 @@
 .menu {
-  background: linear-gradient(135deg, rgba(255, 255, 255, .18) 25%, transparent 25% 50%, rgba(255, 255, 255, .18) 50% 75%, transparent 75%) 0 0 / 48px 48px, var(--lime);
+  background: linear-gradient(135deg, rgba(255, 255, 255, .18) 25%, 
+  transparent 25% 50%, rgba(255, 255, 255, .18) 50% 75%, transparent 75%) 0 0 / 48px 48px, var(--lime);
 }
 .menu::after { display: block; height: 20px; }
 
@@ -7,7 +8,7 @@
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 1.6rem;
-  max-width: 1100px;
+  max-width: 1200px;
   margin: 0 auto;
   text-align: left;
 }
@@ -22,15 +23,53 @@
 .card:nth-child(even) { transform: rotate(.6deg); }
 .card:nth-child(odd) { transform: rotate(-.4deg); }
 
-.card .top { display: flex; justify-content: space-between; padding: .35rem .7rem; font: 700 .7rem var(--pix); text-transform: uppercase; color: #fff; }
-.card .pic { height: 170px; display: grid; place-items: center; font-size: 4.5rem; border-block: 3px solid var(--ink); }
-.card .info { padding: 1rem; display: flex; flex-direction: column; gap: .5rem; flex: 1; }
-.card h3 { font-size: 1.2rem; }
+.card .top { 
+  display: flex; 
+  justify-content: space-between; 
+  padding: .35rem .7rem; 
+  font: 700 .7rem var(--pix); 
+  text-transform: uppercase; 
+  color: #fff; }
+
+.card .pic { 
+  aspect-ratio: 4 / 3.4;
+  height: auto; 
+  display: grid; 
+  place-items: center; 
+  font-size: 4.5rem; 
+  border-block: 3px solid var(--ink);
+  overflow: hidden;}
+ 
+  .card .pic img {
+  width: 100%;
+  height: 100%;
+  object-position: center bottom;
+  object-fit: cover;
+  display: block;}
+
+.card .info { 
+  padding: 1rem; 
+  display: flex; 
+  flex-direction: column; 
+  gap: .5rem; 
+  flex: 1; }
+
+.card h3 { 
+  font-size: 1.2rem; 
+  white-space: nowrap;}
+
 .card .desc { font-weight: 700; }
 .card .det { font-size: .8rem; color: #555; flex: 1; }
 
-.row { display: flex; justify-content: space-between; align-items: center; gap: .5rem; }
-.price { font: 700 1.1rem var(--pix); color: var(--grass-d); }
+.row { 
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center; gap: .5rem; }
+
+.price { 
+  font: 700 1.1rem var(--pix); 
+  color: var(--grass-d); }
+
 .qty { display: flex; border: 3px solid var(--ink); }
 .qty button { width: 30px; border: 0; background: var(--cream); font-weight: 800; cursor: pointer; }
 .qty span { width: 34px; text-align: center; font-weight: 800; align-self: center; }
