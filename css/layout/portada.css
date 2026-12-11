@@ -47,3 +47,12 @@
   object-position: center;
   display: block;
 }
+
+@media (max-width: 768px) {
+  .hero, .hero-content, .hero-container {
+    flex-direction: column !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box;
+  }
+}
