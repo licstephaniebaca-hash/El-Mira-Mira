@@ -19,8 +19,11 @@ export const ZONES = [
 ];
 
 export const STEPS = [
-  { key: 'masa', label: 'Masa', title: 'Paso 1: Elige tu masa', opts: [['Maíz tradicional', '🌽'], ['Masa dulce', '🍬'], ['Maíz azul', '🟦'], ['Masa especial', '✨']] },
-  { key: 'base', label: 'Base', title: 'Paso 2: Elige tu base', opts: [['Salsa verde', '🥬'], ['Mole', '🍫'], ['Salsa roja', '🌶️'], ['Crema dulce', '🍮']] },
-  { key: 'relleno', label: 'Relleno', title: 'Paso 3: Elige tu relleno', opts: [['Pollo', '🍗'], ['Cerdo', '🥩'], ['Rajas con queso', '🧀'], ['Frutas', '🍓'], ['Frijol', '🫘']] },
+  { key: 'masa', label: 'Masa', title: 'Paso 1: Elige tu masa', opts:
+     [['Maíz Tradicional DF', '🌽'], ['Masa Chocolate', '🍫'], ['Maíz Fresa', '🍓'], ['Masa Elote', '✨'], ['Masa Piña', '🍍'] , ['Maza Azul', '🟦'], ['Torteado', '🫔']] },
+  { key: 'base', label: 'Base', title: 'Paso 2: Elige tu base', opts: 
+    [['Salsa verde', '🥬'], ['Mole Poblano', '🌶️'], ['Salsa roja', '🌶️'], ['Salsa guajillo', '🌶️'], ['Salsa Morita', '🌶️'], ['Salsa Ciruela Pasa', '🌶️'], ['Salsa Tamarindo', '🌶️'], ['Salsa Piña', '🍍'], ['Mole Almendrado', '🌱'], ['Mole Verde', '🫒']] },
+  { key: 'relleno', label: 'Relleno', title: 'Paso 3: Elige tu relleno', opts: 
+    [['Pechuga Marinada', '🍗'],['Pechuga desmenuzada', '🍗'], ['Cerdo', '🥩'], ['Costilla', '🍖'], ['Queso Panela', '🧀'], ['Pasas', '🫐'], ['Frijol', '🫘'], ['Champiñones', '🍄‍🟫'], ['Guisado Vegetariano', '🍄‍🟫'], ['Gansito', '🍫']] },
   { key: 'nombre', label: 'Nombre', title: 'Paso 4: Ponle un nombre épico' }
 ];
