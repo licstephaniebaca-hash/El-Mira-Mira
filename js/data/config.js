@@ -1,5 +1,5 @@
 export const WHATSAPP = '529989374276';
-export const PRICE = 38;
+export const PRICE = 35;
 export const CUSTOM_EXTRA = 5;
 
 export const MENU = [
@@ -20,7 +20,7 @@ export const ZONES = [
 
 export const STEPS = [
   { key: 'masa', label: 'Masa', title: 'Paso 1: Elige tu masa', opts:
-     [['Maíz Tradicional DF', '🌽'], ['Masa Chocolate', '🍫'], ['Maíz Fresa', '🍓'], ['Masa Elote', '✨'], ['Masa Piña', '🍍'] , ['Maza Azul', '🟦'], ['Torteado', '🫔']] },
+     [['Maíz Tradicional DF', '🌽'], ['Masa Chocolate', '🍫'], ['Masa Fresa', '🍓'], ['Masa Elote', '✨'], ['Masa Piña', '🍍'] , ['Maza Azul', '🟦'], ['Torteado', '🫔']] },
   { key: 'base', label: 'Base', title: 'Paso 2: Elige tu base', opts: 
     [['Salsa verde', '🥬'], ['Mole Poblano', '🌶️'], ['Salsa roja', '🌶️'], ['Salsa guajillo', '🌶️'], ['Salsa Morita', '🌶️'], ['Salsa Ciruela Pasa', '🌶️'], ['Salsa Tamarindo', '🌶️'], ['Salsa Piña', '🍍'], ['Mole Almendrado', '🌱'], ['Mole Verde', '🫒']] },
   { key: 'relleno', label: 'Relleno', title: 'Paso 3: Elige tu relleno', opts: 
